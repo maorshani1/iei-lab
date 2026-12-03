@@ -1,5 +1,37 @@
 [
   {
+    "id": "firearm-profiles-2026",
+    "type": "article",
+    "year": 2026,
+    "title": "Profiles of licensed firearm owners in Israel after October 7: A latent profile analysis across two samples",
+    "authors": "Shani, M., Ne'eman-Haviv, V., Stern, N., Nagar, G., & Ben Shalom, U.",
+    "bibAuthors": [
+      "Shani, Maor",
+      "Ne'eman-Haviv, Vered",
+      "Stern, Nehemia",
+      "Nagar, Guy",
+      "Ben Shalom, Uzi"
+    ],
+    "venue": "Preventive Medicine Reports, 72, 103745",
+    "doi": "10.1016/j.pmedr.2026.103745",
+    "tags": [
+      "firearms",
+      "gun culture",
+      "Israel",
+      "latent profiles",
+      "conflict"
+    ],
+    "firstAuthor": true,
+    "highlight": true,
+    "openAccess": true,
+    "url": "https://www.sciencedirect.com/science/article/pii/S2211335526003748",
+    "note": "Open access.",
+    "summarySlug": "firearm-owner-profiles-israel",
+    "preview": "paper-firearm-profiles-2026.png",
+    "previewKind": "Journal pre-proof cover",
+    "previewLabel": "Journal pre-proof"
+  },
+  {
     "id": "pnas-nexus-2026",
     "type": "article",
     "year": 2026,

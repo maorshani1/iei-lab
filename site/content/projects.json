@@ -74,11 +74,15 @@
     "id": "gun-culture",
     "title": "Civilian firearm decision-making",
     "topic": "Conflict and society",
-    "status": "Ongoing research",
+    "status": "Published findings and ongoing research",
     "methods": "Surveys · Vignettes · Latent profiles",
     "question": "How do threat, identity, and individual differences relate to firearm attitudes and decisions?",
-    "summary": "The “Stop or I’ll Shoot” project examines civilian firearm decision-making in Israel, including heterogeneity among licensed owners and judgments about the legitimacy of force. Maor Shani is a co-investigator with lead investigator Prof. Uzi Ben Shalom and Dr. Vered Ne’eman-Haviv. Funded by the Israeli Ministry of Innovation, Science and Technology.",
-    "outputs": []
+    "summary": "The “Stop or I’ll Shoot” project examines civilian firearm decision-making in Israel, including differences among licensed owners and judgments about the legitimacy of force. Maor Shani is a co-investigator with lead investigator Prof. Uzi Ben Shalom and Dr. Vered Ne’eman-Haviv. The wider project is funded by the Israeli Ministry of Innovation, Science and Technology. The firearm-owner profile studies reported in our 2026 paper were supported by the Israeli Ministry of National Security.",
+    "outputs": [
+      "firearm-profiles-2026"
+    ],
+    "publishedSummary": "Our open-access paper in Preventive Medicine Reports identifies four firearm-owner profiles in each of two independent Israeli samples: 346 licensed owners in April 2024 and 284 in March–April 2025. Engaged Cautious and Committed Low-Concealment owners recurred across the samples. Both shared strong armed-citizen security beliefs and operational readiness but differed in the importance of keeping the handgun out of family view. The findings motivate research on safety communication tailored to different orientations among owners.",
+    "researchSummary": "firearm-owner-profiles-israel"
   },
   {
     "id": "illness-identity",

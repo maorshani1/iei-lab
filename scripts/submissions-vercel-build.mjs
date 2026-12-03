@@ -12,7 +12,7 @@ const originals=new Map(walk(out).filter(f=>f.endsWith('.html')).map(f=>[f,fs.re
 await import('./submissions-build.mjs');
 const withoutHeader=html=>html.replace(/<header class="site-header(?: academic-header)?">[\s\S]*?<\/header>/,'');
 for(const [file,html] of originals)if(path.basename(file)!=='teaching.html')assert.equal(withoutHeader(fs.readFileSync(file,'utf8')),withoutHeader(html),'Existing page content changed: '+path.basename(file));
-const pages=walk(out).filter(f=>f.endsWith('.html'));assert.equal(pages.length,47);
+const pages=walk(out).filter(f=>f.endsWith('.html'));assert.equal(pages.length,48);
 for(const file of pages){const html=fs.readFileSync(file,'utf8');
  assert.equal((html.match(/<h1\b/g)||[]).length,1,'Expected one page heading');
  const ids=[...html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);assert.equal(ids.length,new Set(ids).size,'Duplicate element identifier');
@@ -30,4 +30,4 @@ execFileSync(process.execPath,[path.join(root,'scripts/test-community.mjs')],{cw
 execFileSync(process.execPath,['--test',path.join(root,'tests/newsletter/newsletter.test.mjs'),path.join(root,'tests/newsletter/maintenance.test.mjs')],{cwd:root,stdio:'inherit'});
 const tests=fs.readdirSync(path.join(root,'tests/submissions')).filter(f=>f.endsWith('.test.mjs')).map(f=>path.join(root,'tests/submissions',f));
 execFileSync(process.execPath,['--test',...tests],{cwd:root,stdio:'inherit'});
-console.log('PASS: original pages preserved; 47-page reference checks; assignment module tests. Intake remains disabled unless all server launch gates are met.');
+console.log('PASS: original pages preserved; 48-page reference checks; assignment module tests. Intake remains disabled unless all server launch gates are met.');

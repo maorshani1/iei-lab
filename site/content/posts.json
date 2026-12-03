@@ -1,5 +1,45 @@
 [
   {
+    "slug": "firearm-owner-profiles-israel",
+    "title": "Profiles of firearm owners in Israel after October 7",
+    "category": "New publication",
+    "deck": "Our new open-access paper identifies four profiles of licensed firearm owners in each of two independent surveys, with two committed orientations recurring across both samples.",
+    "date": "2026-12-03",
+    "publication": "firearm-profiles-2026",
+    "project": "gun-culture",
+    "homepageHighlight": true,
+    "homepageSummary": "How do licensed firearm owners differ in their beliefs, routines and concerns? Our new paper in Preventive Medicine Reports examines two independent Israeli samples surveyed in 2024 and 2025. Two recurring profiles share a strong commitment to armed protection but differ in the importance they place on keeping a handgun out of family view.",
+    "sections": [
+      {
+        "heading": "A new paper from our gun-culture research",
+        "text": "Our new open-access paper in Preventive Medicine Reports examines the different ways licensed firearm owners in Israel relate to their firearms after October 7. It is part of our wider research on gun culture, threat, identity and civilian firearm decision-making."
+      },
+      {
+        "heading": "Two independent studies",
+        "text": "We surveyed 346 licensed firearm owners in April 2024 and a separate sample of 284 in March–April 2025. Using latent profile analysis, we examined combinations of six orientations: belief in armed citizens’ contribution to security, operational readiness, safety-oriented handling norms, the importance of keeping a handgun out of family view, firearm enthusiasm, and concern about the spread of civilian firearms."
+      },
+      {
+        "heading": "Two committed orientations recurred",
+        "text": "We identified four profiles in each sample. Two appeared in both studies: Engaged Cautious and Committed Low-Concealment. Both expressed strong support for armed protection and high operational readiness. They differed especially in the importance they placed on keeping the handgun out of family members’ view, including children. The other profiles were specific to each sample: Wary Engaged and Detached in 2024, and Ambivalent and Disengaged in 2025."
+      },
+      {
+        "heading": "Implications for safety communication",
+        "text": "The findings suggest that safety communication should take account of different orientations among firearm owners. Whether messages tailored to these profiles improve safety is a question for future intervention research. Our household-concealment measure concerned visibility within the family, rather than secure storage or access to a loaded firearm. Because the studies surveyed different participants, comparisons describe differences between samples rather than changes within individual owners."
+      },
+      {
+        "heading": "Research support",
+        "text": "The studies reported in this paper were supported by the Israeli Ministry of National Security."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Shani, M., Ne'eman-Haviv, V., Stern, N., Nagar, G., & Ben Shalom, U. (2026). Profiles of licensed firearm owners in Israel after October 7: A latent profile analysis across two samples. Preventive Medicine Reports, 72, 103745. Open access.",
+        "url": "https://www.sciencedirect.com/science/article/pii/S2211335526003748"
+      }
+    ],
+    "related": ""
+  },
+  {
     "slug": "antisemitism-english-schools-bell-review",
     "title": "Addressing antisemitism in English schools and colleges: the Bell review",
     "category": "Government review",
