@@ -4,9 +4,9 @@
     "name": "Roy Russo",
     "program": "Clinical Psychology · M.A.",
     "institution": "Ariel University",
-    "topic": "ADHD traits and trading decisions",
-    "summary": "An experimental study of ADHD traits, repeated trading, and performance in a simulated market. The focus is on observed behavior under standardized conditions rather than self-reported investment behavior.",
-    "status": "Thesis in progress"
+    "topic": "ADHD traits and financial decision-making",
+    "summary": "Our project examines how ADHD traits relate to trading frequency, decision timing, and performance in a simulated stock market. The experimental task compares behavior in rising, falling, and flat markets, with attention to boredom and the urge to act. The aim is to understand how attention-related characteristics shape financial decisions.",
+    "status": "Second-year thesis student"
   },
   {
     "id": "eden-silne",
@@ -14,36 +14,93 @@
     "program": "Clinical Psychology · M.A.",
     "institution": "Ariel University",
     "topic": "Secondary traumatic stress and vicarious growth",
-    "summary": "Examines cognitive, interpersonal, and personal factors in mental health professionals’ responses to working within a shared traumatic reality, including rumination and client-inspired hope.",
-    "status": "Thesis in progress"
+    "summary": "Our study examines secondary traumatic stress and vicarious posttraumatic growth among mental health professionals treating people affected by October 7 and the subsequent war while sharing the same traumatic reality. It explores associations with intrusive and deliberate rumination, hope inspired by clients, dispositional hope, and therapists’ own exposure to traumatic events.",
+    "status": "Second-year thesis student"
   },
   {
     "id": "shachar-bitton",
     "name": "Shachar Bitton",
     "program": "Clinical Psychology · M.A.",
     "institution": "Ariel University",
-    "topic": "Trauma work, partners, and invalidation",
-    "summary": "Examines spillover and crossover following secondary traumatic stress among Israeli therapists and their partners, with attention to the role of invalidation.",
-    "status": "Thesis in progress"
+    "topic": "Childhood parentification and couple relationships",
+    "summary": "Our study examines whether taking emotional responsibility for parents during childhood is associated with relationship satisfaction in adulthood. Both partners complete questionnaires about childhood parentification and current conflict styles, particularly withdrawal and compliance. The dyadic design examines each person’s own experiences alongside associations involving their partner.",
+    "status": "Second-year thesis student"
   },
   {
     "id": "amit-lavie",
     "name": "Amit Lavie",
     "program": "Organizational Psychology · M.A.",
     "institution": "Ariel University",
-    "topic": "Antisemitism in international working life",
-    "summary": "Studies antisemitic experiences in international work interactions, organizational commitment, burnout, and perceived organizational support among employees in Israel.",
+    "topic": "Antisemitic hostility in international working life",
+    "summary": "Our survey examines antisemitic and anti-Israeli hostility encountered by Jewish employees in Israel through professional contact with clients, suppliers, and colleagues abroad. It investigates associations with work-related burnout, organizational commitment, and perceived organizational support, including situations in which employees continue working with the source of hostility.",
     "note": "Co-supervised with Prof. Abira Reizer",
     "status": "Thesis in progress"
   },
   {
     "id": "sahar-shmueli",
-    "name": "Sahar Shmueli",
-    "program": "Psychology · Master’s thesis",
+    "name": "Sahar Sara Shmueli",
+    "program": "Clinical Psychology · M.A.",
     "institution": "Ariel University",
-    "topic": "Sibling relationships in the context of PTSD",
-    "summary": "Evaluates a six-session intervention for adult siblings when one sibling is coping with PTSD. A nonrandomized controlled pre–post design examines both relationship quality and individual wellbeing.",
-    "status": "Thesis in progress"
+    "topic": "Sibling relationships and wellbeing in the context of PTSD",
+    "summary": "Our study evaluates Tovim HaShnayim, a six-session intervention for adult sibling pairs in which one sibling is coping with PTSD. A nonrandomized comparison before and after the intervention examines sibling relationship quality, emotions toward the sibling, life satisfaction, and psychological wellbeing, considering the experiences of both siblings.",
+    "status": "Second-year thesis student",
+    "note": "Co-supervised with Dr. Avidan Milevsky"
+  },
+  {
+    "id": "yaffa-mayer",
+    "name": "Yaffa Mayer",
+    "program": "Psychology · M.A.",
+    "institution": "Ariel University",
+    "topic": "Beliefs about antisemitism, vigilance, and avoidance",
+    "summary": "Within PANIM, our planned project examines beliefs about whether antisemitism can change and how these beliefs differ from perceptions of threat. It combines questionnaire development and validation with a longitudinal investigation of vigilance and avoidance. Cognitive interviews and pilot testing will help refine the measures before the panel study.",
+    "status": "Tentative thesis project"
+  },
+  {
+    "id": "galia-passentin",
+    "name": "Galia Passentin",
+    "program": "Psychology · M.A.",
+    "institution": "Ariel University",
+    "topic": "Exclusion, loneliness, and international participation",
+    "summary": "Within PANIM, our planned longitudinal study asks whether exclusion in international and online encounters predicts later loneliness, and whether loneliness predicts lower confidence in participating independently in international activities. The project considers earlier levels of loneliness and confidence, everyday discrimination within Israel, and the role of personal resilience.",
+    "status": "Tentative thesis project"
+  },
+  {
+    "id": "brenda-romano",
+    "name": "Brenda Romano",
+    "program": "Psychology · M.A.",
+    "institution": "Ariel University",
+    "topic": "Political stress, action against antisemitism, and wellbeing",
+    "summary": "Within PANIM, our planned longitudinal study examines who takes action against antisemitism after experiencing or witnessing hostility, and how participation relates to later psychological functioning. It considers perceived injustice, anger, social identification, collective efficacy, and how participants evaluate their actions, including their consistency with personal values.",
+    "status": "Tentative thesis project"
+  },
+  {
+    "id": "eliya-salmon",
+    "name": "Eliya Salmon",
+    "program": "Psychology · M.A.",
+    "institution": "Ariel University",
+    "topic": "Parenting young children with celiac disease",
+    "summary": "Our planned questionnaire study focuses on parents of preschool children with celiac disease. It examines parenting experiences, emotions, coping, and perceived parenting competence in the context of managing a gluten-free diet and children’s social lives. The project aims to understand how these everyday demands relate to parents’ experiences of their role.",
+    "status": "Tentative thesis project"
+  },
+  {
+    "id": "yair-spielman",
+    "name": "Yair Spielman",
+    "program": "Student research assistant",
+    "institution": "Ariel University",
+    "role": "research-assistant",
+    "topic": "AI dialogue, beliefs, and intergroup attitudes",
+    "summary": "Contributes to the development of our AI dialogue study, including research questions, dialogue instructions, prototype testing, survey flow, and preparation of study procedures. The project examines beliefs about October 7 alongside empathy and attitudes toward Jews and Israelis.",
+    "status": "Research assistant"
+  },
+  {
+    "id": "chananya-yeres",
+    "name": "Chananya Yeres",
+    "program": "Student research assistant",
+    "institution": "Ariel University",
+    "role": "research-assistant",
+    "topic": "AI dialogue, beliefs, and intergroup attitudes",
+    "summary": "Contributes to the development of our AI dialogue study, including research questions, dialogue instructions, prototype testing, survey flow, and preparation of study procedures. The project examines beliefs about October 7 alongside empathy and attitudes toward Jews and Israelis.",
+    "status": "Research assistant"
   },
   {
     "id": "thomas-grabiak",
