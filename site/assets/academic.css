@@ -260,3 +260,7 @@ body[data-academic] .section-heading h2:first-child{margin-top:0}
   .academic-layout{display:block}
   body[data-academic] .container{width:100%;max-width:none}
 }
+
+/* Profile portrait, shared by the members page and homepage biography. */
+body[data-academic] .director-photo{display:block;width:220px;max-width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:75% 50%;border:1px solid var(--line);align-self:start}
+@media(max-width:760px){body[data-academic] .director-photo{width:160px}}
