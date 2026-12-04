@@ -54,7 +54,7 @@ for(const name of ['data-lab','lab-guide','enhancements'])execFileSync(process.e
 const home=fs.readFileSync(path.join(out,'index.html'),'utf8');assert.ok(!home.includes('Hope before and after October 7'),'Homepage table not removed');
 const bundle=JSON.parse(fs.readFileSync(path.join(root,'site/content/data-explorer.json'),'utf8'));assert.equal(bundle.length,1);assert.equal(Object.keys(bundle[0].groups[0].pairs).length,45);assert.ok(!JSON.stringify(bundle).includes('uid'));
 
-// Resource directory and the user-confirmed visiting-scholar affiliation.
+// Resource directory and the user-confirmed guest researcher affiliation.
 execFileSync(process.execPath,['--check',path.join(root,'scripts/resources-page.mjs')]);
 const resources=JSON.parse(fs.readFileSync(path.join(root,'site/content/resources.json'),'utf8'));
 assert.equal(resources.entries.length,18);
@@ -76,7 +76,7 @@ const search=fs.readFileSync(path.join(out,'assets/search-index.js'),'utf8');
 for(const r of resources.entries)assert.ok(search.includes(`resources.html#${r.id}`));
 for(const p of ['index','people','about']){
  const html=fs.readFileSync(path.join(out,p+'.html'),'utf8');
- assert.ok(html.includes('visiting scholar at '),p+' is missing the visiting-scholar role');
+ assert.ok(html.includes('guest researcher at '),p+' is missing the guest researcher role');
  assert.ok(html.includes('https://constructor.university/'),p+' is missing the institution link');
  assert.ok(html.includes('in Bremen, Germany'),p+' is missing the location');
 }

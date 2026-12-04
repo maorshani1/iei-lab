@@ -9,7 +9,7 @@ const walk=d=>fs.readdirSync(d,{withFileTypes:true}).flatMap(e=>e.isDirectory()?
 const pages=walk(out).filter(p=>p.endsWith('.html'));
 assert.equal(pages.length,45);
 for(const p of pages){const h=fs.readFileSync(p,'utf8');assert.ok(h.includes('data-design="elegant"'),p);assert.ok(h.includes('assets/elegant.css')&&h.includes('assets/elegant.js'));assert.equal((h.match(/id="main-nav"/g)||[]).length,1);assert.ok(h.includes('>Useful links</a>'));assert.ok(h.includes('data-open-search'));}
-const home=read('index.html');assert.ok(home.includes('class="ser-hero container"'));assert.ok(home.includes('campus-library.jpg'));assert.ok(home.includes('visiting scholar at '));
+const home=read('index.html');assert.ok(home.includes('class="ser-hero container"'));assert.ok(home.includes('campus-library.jpg'));assert.ok(home.includes('guest researcher at '));
 const decode=s=>s.replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&amp;/g,'&');
 const d=JSON.parse(fs.readFileSync(path.join(root,'site/content/data-explorer.json'),'utf8')).find(d=>d.id==='germany-published');
 for(const p of ['index.html','projects/antisemitism-health.html']){
