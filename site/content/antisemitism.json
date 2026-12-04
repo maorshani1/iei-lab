@@ -40,5 +40,8 @@
     }
   ],
   "development": "We are also developing research on inclusion in educational and professional settings, and on ways to support communities facing antisemitism.",
-  "invitation": "Interested in research collaboration, student projects, a talk, or the practical questions raised by this work? We welcome conversations with researchers, students, educators, and community organizations. Contact Dr. Maor Shani and SERI Lab to learn more."
+  "invitation": "Interested in research collaboration, student projects, a talk, or the practical questions raised by this work? We welcome conversations with researchers, students, educators, and community organizations. Contact Dr. Maor Shani and SERI Lab to learn more.",
+  "featuredProjects": [
+    "panim"
+  ]
 }

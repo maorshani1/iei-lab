@@ -14,6 +14,66 @@
     ]
   },
   {
+    "id": "panim",
+    "title": "PANIM: antisemitism, identity, and mental health",
+    "shortTitle": "PANIM",
+    "topic": "Antisemitism",
+    "status": "In development",
+    "methods": "Longitudinal surveys · Psychological measurement",
+    "question": "How do experiences of antisemitism and exclusion shape identity, social connections, and well-being over time?",
+    "summary": "PANIM is a long-term longitudinal project we are developing at SERI Lab. We plan to follow adults in Israel through repeated surveys to understand experiences of antisemitism and identity-related exclusion, how people interpret and respond to them, and how their social lives and psychological well-being develop over time.",
+    "outputs": [],
+    "publicOverview": {
+      "parent": {
+        "path": "antisemitism",
+        "title": "Antisemitism research"
+      },
+      "heading": "PANIM",
+      "nameExplanation": "PANIM stands for Panel on Antisemitism, National Identity and Mental Health. The Hebrew word panim (פנים) means “faces”.",
+      "sections": [
+        {
+          "id": "approach",
+          "title": "Following experiences over time",
+          "paragraphs": [
+            "By staying in touch with the same participants over an extended period, we aim to understand how experiences and responses change, accumulate, or become less prominent. Repeated follow-ups will allow us to study how experiences of exclusion relate to later social connection and well-being, and how people’s circumstances and resources shape their subsequent experiences.",
+            "The project brings together established psychological measures and the development of measures suited to these experiences. Our current work focuses on preparing and evaluating the questionnaires for the longitudinal study."
+          ]
+        },
+        {
+          "id": "questions",
+          "title": "What we will study",
+          "topics": [
+            {
+              "title": "Experiences and perceptions",
+              "text": "Encounters with antisemitism, hostility, and exclusion in everyday life, online, and in international settings, alongside how people understand these experiences."
+            },
+            {
+              "title": "Identity and belonging",
+              "text": "Jewish and Israeli identities, feelings of acceptance, and participation in social and international life."
+            },
+            {
+              "title": "Coping and responses",
+              "text": "How people respond to difficult encounters, draw on support, and become involved in action against antisemitism."
+            },
+            {
+              "title": "Social connection and well-being",
+              "text": "Loneliness, relationships, psychological distress, positive mental health, and resources for resilience."
+            }
+          ]
+        }
+      ],
+      "teamIntroduction": "Led by Dr. Maor Shani at SERI Lab, PANIM brings together connected master’s thesis projects. Brenda Romano, Galia Passentin, and Yaffa Mayer are part of the project, each contributing a distinct research focus.",
+      "team": [
+        "brenda-romano",
+        "galia-passentin",
+        "yaffa-mayer"
+      ],
+      "contactTitle": "Interested in PANIM?",
+      "contactText": "We welcome conversations with researchers, students, and community organizations interested in this work. If you would like to collaborate, ask about getting involved, or learn more about the project, please contact us and mention PANIM.",
+      "contactLabel": "Contact us about PANIM"
+    }
+  },
+  {
     "id": "accommodation",
     "title": "Responses to discrimination and exclusion",
     "topic": "Antisemitism",
