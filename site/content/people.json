@@ -83,7 +83,11 @@
     "institution": "Ariel University",
     "topic": "Parenting young children with celiac disease",
     "summary": "Our planned questionnaire study focuses on parents of preschool children with celiac disease. It examines parenting experiences, emotions, coping, and perceived parenting competence in the context of managing a gluten-free diet and children’s social lives. The project aims to understand how these everyday demands relate to parents’ experiences of their role.",
-    "status": "Tentative thesis project"
+    "status": "Tentative thesis project",
+    "coSupervisor": {
+      "name": "Sonya Meyer",
+      "url": "https://www.ariel.ac.il/wp/sonya-meyer/"
+    }
   },
   {
     "id": "yair-spielman",
